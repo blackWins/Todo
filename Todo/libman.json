@@ -1,0 +1,21 @@
+﻿{
+  "version": "3.0",
+  "defaultProvider": "cdnjs",
+  "libraries": [
+    {
+      "library": "datatables.net-fixedcolumns@5.0.5",
+      "destination": "wwwroot/libs/datatables.net-fixedcolumns/",
+      "files": [
+        "dataTables.fixedColumns.min.js"
+      ]
+    },
+    {
+      "library": "datatables.net-fixedcolumns-bs5@5.0.5",
+      "destination": "wwwroot/libs/datatables.net-fixedcolumns-bs5/",
+      "files": [
+        "fixedColumns.bootstrap5.min.js",
+        "fixedColumns.bootstrap5.min.css"
+      ]
+    }
+  ]
+}

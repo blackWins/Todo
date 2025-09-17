@@ -1,0 +1,14 @@
+﻿{
+  "applications": {
+    "Todo": {
+      "type": "dotnet-project",
+      "launchUrl": "https://localhost:44372",
+      "healthCheckEndpoint": "/health-status",
+      "healthUiEndpoint": "/health-ui",
+      "path": "../../Todo/Todo.csproj",
+      "execution": {
+        "order": 0
+      }
+    }
+  }
+}
